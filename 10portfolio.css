@@ -1,0 +1,281 @@
+body {
+    background-color: rgb(2, 2, 12);
+}
+
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+
+.name {
+    color: rgb(173, 85, 22);
+    font-size: 40px;
+}
+
+
+.nav-container {
+    display: flex;
+    gap: 25px;
+    padding: 10px 25px;
+    background: black;
+    border-radius: 50px;
+    border: 1px solid red;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+
+.nav-container  {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-container :hover {
+    color: red;
+    text-shadow: 0 0 10px red;
+}
+
+
+.contact-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid red;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: red;
+    box-shadow: 0 0 15px red;
+}
+
+.items {
+     color: white;
+    padding-left: 30px;
+    flex: auto;
+}
+
+.containerofdetails {
+    line-height:   20px;
+}
+.hireme-btn{
+
+
+    background: transparent;
+    color: white;
+    border: 1px solid red;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hireme-btn:hover{
+     background: red;
+    box-shadow: 0 0 15px red;
+}
+
+.title {
+    font-weight: bold;
+    color: blueviolet;
+    font-size: 48px;
+
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.subtitle {
+    font-size: 24px;
+    color: #af1212;
+
+    
+    font-size: 24px;
+
+}
+
+p {
+    color: rgb(177, 194, 194);
+
+}
+
+.ronaldo {
+    
+    width: 100%;
+    max-width: 400px;
+    border-radius: 30px;
+ box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+cursor: pointer;
+}
+.ronaldo:hover {
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.7);
+    transition: 0.3s ease;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 60px;
+}
+
+.items:hover {
+    color: red;
+}
+
+span {
+
+  
+    color: violet;
+
+    text-decoration: double;
+
+}
+
+.aboutme {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+    color: whitesmoke;
+
+
+
+text-shadow: 0 0 15px rgba(255, 255, 255, 0.6),
+                 0 0 30px rgba(255, 0, 0, 0.4);
+
+
+
+
+    margin-bottom: 80px;
+
+}
+.aboutme:hover {
+    text-shadow: 0 0 25px rgba(255, 255, 255, 0.9),
+                 0 0 40px rgba(255, 0, 0, 0.6);
+    transition: 0.3s ease;
+}
+.about {
+    
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 0 50px;
+
+
+
+}
+
+.ronaldo2 {
+    padding-left: 40px;
+
+    border-radius: 30px;
+}
+
+.aboutp {
+    padding-left: 60px;
+
+}
+
+.card1 {
+   
+    height: 260px;
+    width: 300px;
+    border: 2px solid rgb(160, 12, 12);
+    border-radius: 20px;
+    padding: 15px;
+
+}
+
+.projects {
+
+    text-align: center;
+    color: rgb(107, 0, 0);
+    text-decoration: solid;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card1p {
+    text-align: center;
+}
+
+.card2 {
+   
+    height: 260px;
+    width: 300px;
+    border: 2px solid rgb(160, 12, 12);
+    border-radius: 20px;
+    padding: 15px;
+
+
+}
+.experience{
+    text-align: center;
+    color: rgb(107, 0, 0);
+    text-decoration: solid;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card2p{
+    text-align: center;
+}
+.card3{
+    height: 260px;
+    width: 300px;
+    border: 2px solid rgb(160, 12, 12);
+    border-radius: 20px;
+    padding: 15px;
+
+
+
+}
+.software{
+    text-align: center;
+    color: rgb(107, 0, 0);
+    text-decoration: solid;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+  
+    
+}
+.card3p{
+     text-align: center;
+}
+.card-container{
+    
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+
+}
+.card1, .card2, .card3 {
+    transition: 0.3s ease;
+}
+.card1:hover, .card2:hover, .card3:hover {
+    
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(255, 0, 0, 0.4);
+    cursor: pointer;
+
+}
+.getintouch{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+    color: whitesmoke;
+
+}
+html{
+  scroll-behavior: smooth;
+}
